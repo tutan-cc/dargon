@@ -1,0 +1,717 @@
+{
+ "schema": 2,
+ "modelName": "DragonKid",
+ "version": "1.0.0",
+ "canvasWidth": 516,
+ "canvasHeight": 958,
+ "headPivot": [
+  259,
+  470
+ ],
+ "neckPivot": [
+  259.0,
+  470.0
+ ],
+ "eyeLCenter": [
+  177.5,
+  326.0
+ ],
+ "eyeRCenter": [
+  340.5,
+  326.0
+ ],
+ "mouthCenter": [
+  261.0,
+  393.5
+ ],
+ "parts": [
+  {
+   "id": "hair_bangs_back",
+   "name": "backhair_silhouette",
+   "nameZh": "hair_back",
+   "group": "body",
+   "zIndex": 0,
+   "pivot": [
+    259.0,
+    300.0
+   ],
+   "meshCols": 8,
+   "meshRows": 10,
+   "src": "./characters/dragonkid/parts/hair_bangs_back.png",
+   "bounds": {
+    "x": 75,
+    "y": 55,
+    "w": 371,
+    "h": 400
+   }
+  },
+  {
+   "id": "body_hood_back",
+   "name": "body_hood_back",
+   "nameZh": "hood_back",
+   "group": "body",
+   "zIndex": 1,
+   "pivot": [
+    259.0,
+    470.0
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/dragonkid/parts/body_hood_back.png",
+   "bounds": {
+    "x": 194,
+    "y": 415,
+    "w": 131,
+    "h": 111
+   }
+  },
+  {
+   "id": "body_neck",
+   "name": "body_neck",
+   "nameZh": "neck",
+   "group": "body",
+   "zIndex": 2,
+   "pivot": [
+    259.0,
+    470.0
+   ],
+   "meshCols": 4,
+   "meshRows": 6,
+   "src": "./characters/dragonkid/parts/body_neck.png",
+   "bounds": {
+    "x": 231,
+    "y": 421,
+    "w": 57,
+    "h": 91
+   }
+  },
+  {
+   "id": "body_torso",
+   "name": "body_torso",
+   "nameZh": "torso",
+   "group": "body",
+   "zIndex": 3,
+   "pivot": [
+    259.0,
+    690.0
+   ],
+   "meshCols": 10,
+   "meshRows": 12,
+   "src": "./characters/dragonkid/parts/body_torso.png",
+   "bounds": {
+    "x": 149,
+    "y": 425,
+    "w": 218,
+    "h": 491
+   }
+  },
+  {
+   "id": "leg_L",
+   "name": "leg_L",
+   "nameZh": "leg_L",
+   "group": "body",
+   "zIndex": 4,
+   "pivot": [
+    203.0,
+    745.0
+   ],
+   "meshCols": 5,
+   "meshRows": 8,
+   "src": "./characters/dragonkid/parts/leg_L.png",
+   "bounds": {
+    "x": 178,
+    "y": 707,
+    "w": 67,
+    "h": 133
+   }
+  },
+  {
+   "id": "leg_R",
+   "name": "leg_R",
+   "nameZh": "leg_R",
+   "group": "body",
+   "zIndex": 5,
+   "pivot": [
+    320.0,
+    745.0
+   ],
+   "meshCols": 5,
+   "meshRows": 8,
+   "src": "./characters/dragonkid/parts/leg_R.png",
+   "bounds": {
+    "x": 276,
+    "y": 706,
+    "w": 67,
+    "h": 134
+   }
+  },
+  {
+   "id": "body_shorts",
+   "name": "body_shorts",
+   "nameZh": "shorts",
+   "group": "body",
+   "zIndex": 6,
+   "pivot": [
+    259.0,
+    690.0
+   ],
+   "meshCols": 8,
+   "meshRows": 5,
+   "src": "./characters/dragonkid/parts/body_shorts.png",
+   "bounds": {
+    "x": 160,
+    "y": 657,
+    "w": 200,
+    "h": 96
+   }
+  },
+  {
+   "id": "shoe_L",
+   "name": "shoe_L",
+   "nameZh": "shoe_L",
+   "group": "body",
+   "zIndex": 7,
+   "pivot": [
+    203.0,
+    745.0
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/dragonkid/parts/shoe_L.png",
+   "bounds": {
+    "x": 142,
+    "y": 818,
+    "w": 103,
+    "h": 122
+   }
+  },
+  {
+   "id": "shoe_R",
+   "name": "shoe_R",
+   "nameZh": "shoe_R",
+   "group": "body",
+   "zIndex": 8,
+   "pivot": [
+    320.0,
+    745.0
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/dragonkid/parts/shoe_R.png",
+   "bounds": {
+    "x": 273,
+    "y": 819,
+    "w": 100,
+    "h": 121
+   }
+  },
+  {
+   "id": "arm_L",
+   "name": "arm_L",
+   "nameZh": "arm_L",
+   "group": "body",
+   "zIndex": 9,
+   "pivot": [
+    150.0,
+    470.0
+   ],
+   "meshCols": 7,
+   "meshRows": 12,
+   "src": "./characters/dragonkid/parts/arm_L.png",
+   "bounds": {
+    "x": 58,
+    "y": 423,
+    "w": 155,
+    "h": 282
+   }
+  },
+  {
+   "id": "arm_R",
+   "name": "arm_R",
+   "nameZh": "arm_R",
+   "group": "body",
+   "zIndex": 10,
+   "pivot": [
+    368.0,
+    470.0
+   ],
+   "meshCols": 7,
+   "meshRows": 12,
+   "src": "./characters/dragonkid/parts/arm_R.png",
+   "bounds": {
+    "x": 306,
+    "y": 423,
+    "w": 158,
+    "h": 281
+   }
+  },
+  {
+   "id": "hand_L",
+   "name": "hand_L",
+   "nameZh": "hand_L",
+   "group": "body",
+   "zIndex": 11,
+   "pivot": [
+    150.0,
+    470.0
+   ],
+   "meshCols": 5,
+   "meshRows": 6,
+   "src": "./characters/dragonkid/parts/hand_L.png",
+   "bounds": {
+    "x": 50,
+    "y": 630,
+    "w": 79,
+    "h": 75
+   }
+  },
+  {
+   "id": "hand_R",
+   "name": "hand_R",
+   "nameZh": "hand_R",
+   "group": "body",
+   "zIndex": 12,
+   "pivot": [
+    368.0,
+    470.0
+   ],
+   "meshCols": 5,
+   "meshRows": 6,
+   "src": "./characters/dragonkid/parts/hand_R.png",
+   "bounds": {
+    "x": 392,
+    "y": 631,
+    "w": 80,
+    "h": 75
+   }
+  },
+  {
+   "id": "face_base",
+   "name": "face_base",
+   "nameZh": "face",
+   "group": "face",
+   "zIndex": 13,
+   "pivot": [
+    259.0,
+    470.0
+   ],
+   "meshCols": 18,
+   "meshRows": 20,
+   "src": "./characters/dragonkid/parts/face_base.png",
+   "bounds": {
+    "x": 77,
+    "y": 52,
+    "w": 374,
+    "h": 395
+   }
+  },
+  {
+   "id": "eye_L_sclera",
+   "name": "eye_L_sclera",
+   "nameZh": "eye_L_sclera",
+   "group": "head",
+   "zIndex": 55,
+   "pivot": [
+    177.5,
+    326.0
+   ],
+   "meshCols": 7,
+   "meshRows": 7,
+   "src": "./characters/dragonkid/parts/eye_L_sclera.png",
+   "bounds": {
+    "x": 144,
+    "y": 296,
+    "w": 96,
+    "h": 82
+   }
+  },
+  {
+   "id": "eye_L_iris",
+   "name": "eye_L_iris",
+   "nameZh": "eye_L_iris",
+   "group": "head",
+   "zIndex": 56,
+   "pivot": [
+    177.5,
+    326.0
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/dragonkid/parts/eye_L_iris.png",
+   "bounds": {
+    "x": 184,
+    "y": 312,
+    "w": 51,
+    "h": 61
+   },
+   "clipBy": "eye_L_sclera"
+  },
+  {
+   "id": "eye_L_lashes_upper",
+   "name": "eye_L_lashes_upper",
+   "nameZh": "eye_L_lash",
+   "group": "head",
+   "zIndex": 57,
+   "pivot": [
+    177.5,
+    326.0
+   ],
+   "meshCols": 7,
+   "meshRows": 7,
+   "src": "./characters/dragonkid/parts/eye_L_lashes_upper.png",
+   "bounds": {
+    "x": 144,
+    "y": 296,
+    "w": 96,
+    "h": 82
+   }
+  },
+  {
+   "id": "eye_L_closed",
+   "name": "eye_L_closed",
+   "nameZh": "eyelid_L",
+   "group": "head",
+   "zIndex": 62,
+   "pivot": [
+    193,
+    345
+   ],
+   "meshCols": 5,
+   "meshRows": 4,
+   "src": "./characters/dragonkid/parts/eye_L_closed.png",
+   "bounds": {
+    "x": 151,
+    "y": 328,
+    "w": 84,
+    "h": 32
+   },
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_sclera",
+   "name": "eye_R_sclera",
+   "nameZh": "eye_R_sclera",
+   "group": "head",
+   "zIndex": 51,
+   "pivot": [
+    340.5,
+    326.0
+   ],
+   "meshCols": 7,
+   "meshRows": 7,
+   "src": "./characters/dragonkid/parts/eye_R_sclera.png",
+   "bounds": {
+    "x": 282,
+    "y": 296,
+    "w": 96,
+    "h": 82
+   }
+  },
+  {
+   "id": "eye_R_iris",
+   "name": "eye_R_iris",
+   "nameZh": "eye_R_iris",
+   "group": "head",
+   "zIndex": 52,
+   "pivot": [
+    340.5,
+    326.0
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/dragonkid/parts/eye_R_iris.png",
+   "bounds": {
+    "x": 287,
+    "y": 312,
+    "w": 51,
+    "h": 61
+   },
+   "clipBy": "eye_R_sclera"
+  },
+  {
+   "id": "eye_R_lashes_upper",
+   "name": "eye_R_lashes_upper",
+   "nameZh": "eye_R_lash",
+   "group": "head",
+   "zIndex": 53,
+   "pivot": [
+    340.5,
+    326.0
+   ],
+   "meshCols": 7,
+   "meshRows": 7,
+   "src": "./characters/dragonkid/parts/eye_R_lashes_upper.png",
+   "bounds": {
+    "x": 282,
+    "y": 296,
+    "w": 96,
+    "h": 82
+   }
+  },
+  {
+   "id": "eye_R_closed",
+   "name": "eye_R_closed",
+   "nameZh": "eyelid_R",
+   "group": "head",
+   "zIndex": 61,
+   "pivot": [
+    328,
+    345
+   ],
+   "meshCols": 5,
+   "meshRows": 4,
+   "src": "./characters/dragonkid/parts/eye_R_closed.png",
+   "bounds": {
+    "x": 286,
+    "y": 328,
+    "w": 84,
+    "h": 32
+   },
+   "opacity": 1
+  },
+  {
+   "id": "brow_L",
+   "name": "brow_L",
+   "nameZh": "brow_L",
+   "group": "head",
+   "zIndex": 42,
+   "pivot": [
+    183.0,
+    262.0
+   ],
+   "meshCols": 5,
+   "meshRows": 3,
+   "src": "./characters/dragonkid/parts/brow_L.png",
+   "bounds": {
+    "x": 159,
+    "y": 273,
+    "w": 76,
+    "h": 31
+   }
+  },
+  {
+   "id": "brow_R",
+   "name": "brow_R",
+   "nameZh": "brow_R",
+   "group": "head",
+   "zIndex": 43,
+   "pivot": [
+    337.0,
+    262.0
+   ],
+   "meshCols": 5,
+   "meshRows": 3,
+   "src": "./characters/dragonkid/parts/brow_R.png",
+   "bounds": {
+    "x": 289,
+    "y": 273,
+    "w": 76,
+    "h": 31
+   }
+  },
+  {
+   "id": "mouth_closed",
+   "name": "mouth_closed",
+   "nameZh": "mouth",
+   "group": "head",
+   "zIndex": 44,
+   "pivot": [
+    261,
+    392
+   ],
+   "meshCols": 6,
+   "meshRows": 3,
+   "src": "./characters/dragonkid/parts/mouth_closed.png",
+   "bounds": {
+    "x": 228,
+    "y": 381,
+    "w": 66,
+    "h": 23
+   }
+  },
+  {
+   "id": "mouth_closed_smile",
+   "name": "mouth_closed_smile",
+   "nameZh": "mouth_smile",
+   "group": "head",
+   "zIndex": 45,
+   "pivot": [
+    261.0,
+    385.0
+   ],
+   "meshCols": 6,
+   "meshRows": 3,
+   "src": "./characters/dragonkid/parts/mouth_closed_smile.png",
+   "bounds": {
+    "x": 223,
+    "y": 383,
+    "w": 76,
+    "h": 20
+   },
+   "visible": false
+  },
+  {
+   "id": "mouth_closed_sad",
+   "name": "mouth_closed_sad",
+   "nameZh": "mouth_sad",
+   "group": "head",
+   "zIndex": 46,
+   "pivot": [
+    261.0,
+    385.0
+   ],
+   "meshCols": 6,
+   "meshRows": 3,
+   "src": "./characters/dragonkid/parts/mouth_closed_sad.png",
+   "bounds": {
+    "x": 226,
+    "y": 388,
+    "w": 70,
+    "h": 16
+   },
+   "visible": false
+  },
+  {
+   "id": "mouth_cavity",
+   "name": "mouth_cavity",
+   "nameZh": "mouth_open",
+   "group": "head",
+   "zIndex": 47,
+   "pivot": [
+    261,
+    393.5
+   ],
+   "meshCols": 6,
+   "meshRows": 5,
+   "src": "./characters/dragonkid/parts/mouth_cavity.png",
+   "bounds": {
+    "x": 238,
+    "y": 382,
+    "w": 47,
+    "h": 31
+   }
+  },
+  {
+   "id": "mouth_cavity_smile",
+   "name": "mouth_cavity_smile",
+   "nameZh": "mouth_open_smile",
+   "group": "head",
+   "zIndex": 48,
+   "pivot": [
+    261.0,
+    385.0
+   ],
+   "meshCols": 6,
+   "meshRows": 5,
+   "src": "./characters/dragonkid/parts/mouth_cavity_smile.png",
+   "bounds": {
+    "x": 235,
+    "y": 387,
+    "w": 53,
+    "h": 26
+   },
+   "visible": false
+  },
+  {
+   "id": "mouth_pout",
+   "name": "mouth_pout",
+   "nameZh": "mouth_open_round",
+   "group": "head",
+   "zIndex": 49,
+   "pivot": [
+    261,
+    393.5
+   ],
+   "meshCols": 5,
+   "meshRows": 5,
+   "src": "./characters/dragonkid/parts/mouth_pout.png",
+   "bounds": {
+    "x": 244,
+    "y": 382,
+    "w": 34,
+    "h": 31
+   }
+  },
+  {
+   "id": "mouth_tongue",
+   "name": "mouth_tongue",
+   "nameZh": "tongue",
+   "group": "head",
+   "zIndex": 50,
+   "pivot": [
+    261.0,
+    385.0
+   ],
+   "meshCols": 4,
+   "meshRows": 4,
+   "src": "./characters/dragonkid/parts/mouth_tongue.png",
+   "bounds": {
+    "x": 241,
+    "y": 381,
+    "w": 41,
+    "h": 31
+   },
+   "visible": false
+  },
+  {
+   "id": "hair_bangs",
+   "name": "hair_bangs",
+   "nameZh": "hair_C",
+   "group": "hair",
+   "zIndex": 36,
+   "pivot": [
+    259.0,
+    250.0
+   ],
+   "meshCols": 10,
+   "meshRows": 10,
+   "src": "./characters/dragonkid/parts/hair_bangs.png",
+   "bounds": {
+    "x": 73,
+    "y": 49,
+    "w": 369,
+    "h": 406
+   }
+  },
+  {
+   "id": "head_fin_L",
+   "name": "head_fin_L",
+   "nameZh": "horn_L",
+   "group": "accessory",
+   "zIndex": 37,
+   "pivot": [
+    150.0,
+    225.0
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/dragonkid/parts/head_fin_L.png",
+   "bounds": {
+    "x": 75,
+    "y": 110,
+    "w": 78,
+    "h": 141
+   }
+  },
+  {
+   "id": "head_fin_R",
+   "name": "head_fin_R",
+   "nameZh": "horn_R",
+   "group": "accessory",
+   "zIndex": 38,
+   "pivot": [
+    368.0,
+    225.0
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/dragonkid/parts/head_fin_R.png",
+   "bounds": {
+    "x": 371,
+    "y": 109,
+    "w": 77,
+    "h": 142
+   }
+  }
+ ]
+}

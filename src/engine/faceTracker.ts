@@ -79,6 +79,11 @@ export class WebcamFaceTracker {
   private filters = new Map<ParamId, OneEuroFilter>();
   private smoothed: Partial<ParamValues> = {};
   private latestLandmarks: Array<{ x: number; y: number; z: number }> = [];
+  private latestBlendshapes: Readonly<Record<string, number>> = {};
+
+  public getBlendshapes(): Readonly<Record<string, number>> {
+    return this.latestBlendshapes;
+  }
 
   public async start(
     videoEl: HTMLVideoElement,
@@ -278,6 +283,7 @@ export class WebcamFaceTracker {
         bs[cat.categoryName] = cat.score;
       }
     }
+    this.latestBlendshapes = bs;
 
     let rawYaw = 0;
     let rawPitch = 0;

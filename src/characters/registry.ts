@@ -97,6 +97,15 @@ function parseCharacterPack(raw: unknown, sourcePath: string): CharacterPack {
     alpha: asNumber(raw.render.bangsShadow.alpha, `${sourcePath}.render.bangsShadow.alpha`),
     offsetY: asNumber(raw.render.bangsShadow.offsetY, `${sourcePath}.render.bangsShadow.offsetY`),
   };
+  let sleeveAttachment: CharacterPack['render']['sleeveAttachment'];
+  if (raw.render.sleeveAttachment !== undefined) {
+    const config = raw.render.sleeveAttachment;
+    if (!isRecord(config)) throw new Error(`Invalid render.sleeveAttachment in ${sourcePath}`);
+    const lockedThroughY = asNumber(config.lockedThroughY, `${sourcePath}.render.sleeveAttachment.lockedThroughY`);
+    const freeFromY = asNumber(config.freeFromY, `${sourcePath}.render.sleeveAttachment.freeFromY`);
+    if (freeFromY <= lockedThroughY) throw new Error(`Invalid sleeve attachment range in ${sourcePath}`);
+    sleeveAttachment = { lockedThroughY, freeFromY };
+  }
   let eyeGaze: CharacterPack['render']['eyeGaze'];
   if (raw.render.eyeGaze !== undefined) {
     if (!isRecord(raw.render.eyeGaze)) {
@@ -145,7 +154,7 @@ function parseCharacterPack(raw: unknown, sourcePath: string): CharacterPack {
     assetBase,
     rigUrl: `${assetBase}/${rigFile}`,
     avatar: { candidates, badgeStyle },
-    render: { bangsShadow, eyeGaze },
+    render: { bangsShadow, eyeGaze, sleeveAttachment },
     props,
     license,
     i18n,

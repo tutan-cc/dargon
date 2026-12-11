@@ -34,6 +34,7 @@ export interface CharacterRenderConfig {
     offsetY: number;
   };
   eyeGaze?: EyeGazeConfig;
+  sleeveAttachment?: { lockedThroughY: number; freeFromY: number };
 }
 
 export interface CharacterAvatarConfig {

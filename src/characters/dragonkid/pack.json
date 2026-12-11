@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "dragonkid",
+  "order": 10,
+  "accent": "#E23B2E",
+  "assetBase": "./characters/dragonkid",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "sleeveAttachment": {
+      "lockedThroughY": 607,
+      "freeFromY": 646
+    },
+    "bangsShadow": {
+      "alpha": 0.16,
+      "offsetY": 9
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "小龙人",
+      "studioTitle": "小龙人 Studio",
+      "tagline": "红色连帽衫小龙人 · 34 层",
+      "featureHint": "两只恶魔角随风摆动 · 44 个可调参数",
+      "keywords": "小龙人 dragonkid 恶魔角 红卫衣 换小龙人 switch character"
+    },
+    "en": {
+      "name": "DragonKid",
+      "studioTitle": "DragonKid Studio",
+      "tagline": "DragonKid in a red hoodie · 34 layers",
+      "featureHint": "Demon horns sway with head motion",
+      "keywords": "dragonkid demon horns red hoodie switch character"
+    }
+  }
+}

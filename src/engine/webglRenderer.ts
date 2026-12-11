@@ -1801,6 +1801,8 @@ export class Live2DWebGLRenderer {
     const armH = isLeftArm
       ? anchors.hasArmL ? anchors.armLH : Math.max(1, b.h)
       : anchors.hasArmR ? anchors.armRH : Math.max(1, b.h);
+    const sleeveAttachment = role === PartRole.ARM_LIMB ? this.renderConfig.sleeveAttachment : undefined;
+    const sleeveTorso = sleeveAttachment ? this.partMap.get('body_torso')?.meta.bounds : undefined;
 
     const sideParentRootX = isLeftPart
       ? anchors.hasSideHairL ? anchors.sideHairLRootX : rootX
@@ -2049,6 +2051,19 @@ export class Live2DWebGLRenderer {
           this.rotate2DInPlace(armLocalX, armLocalY, 0, 0, shRoll);
           x = liveShX + this.tmpX;
           y = liveShY + this.tmpY;
+          if (sleeveAttachment && sleeveTorso && by0 < sleeveAttachment.freeFromY) {
+            // Anchor upper sleeve pixels to the same deformation as the hoodie.
+            // The forearm and hand ease into the shared shoulder swing at the cuff.
+            const t = Math.max(0, (by0 - sleeveAttachment.lockedThroughY) /
+              (sleeveAttachment.freeFromY - sleeveAttachment.lockedThroughY));
+            const swingWeight = t * t * (3 - 2 * t);
+            const torsoU = (bx0 - sleeveTorso.x) / sleeveTorso.w;
+            const torsoV = Math.min(1, Math.max(0, (by0 - sleeveTorso.y) / sleeveTorso.h));
+            const breathSpread = (torsoU - 0.5) * Math.sin(torsoV * Math.PI) * breath * 3.8;
+            this.evalBodyPointInPlace(bx0 + breathSpread, by0, 1.0, true);
+            x = this.tmpX + (x - this.tmpX) * swingWeight;
+            y = this.tmpY + (y - this.tmpY) * swingWeight;
+          }
           break;
         }
         case PartRole.LOWER_BODY: {
